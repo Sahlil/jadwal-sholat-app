@@ -66,10 +66,10 @@
               "label": "Jadwal Sholat",
               "description": "Jadwal sholat hari ini untuk kota pilihan Anda",
               "minWidth": "320dp",
-              "minHeight": "70dp",
+              "minHeight": "60dp",
               "targetCellWidth": 5,
               "targetCellHeight": 1,
-              "resizeMode": "horizontal",
+              "resizeMode": "horizontal|vertical",
               "updatePeriodMillis": 1800000
             }
           ]

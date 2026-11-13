@@ -106,7 +106,7 @@ export default function KalenderScreen() {
               </Text>
             ))}
             {Array.from({ length: leadingBlanks }, (_, i) => (
-              <View key={`b-${i}`} />
+              <View key={`b-${i}`} style={styles.emptyCell} />
             ))}
             {cells.map((cell) => (
               <Pressable
@@ -241,6 +241,10 @@ const createStyles = (colors: ThemeColors) =>
       fontSize: 12,
       fontWeight: "700",
       paddingVertical: 6,
+    },
+    emptyCell: {
+      width: `${100 / 7}%`,
+      aspectRatio: 1,
     },
     cell: {
       width: `${100 / 7}%`,

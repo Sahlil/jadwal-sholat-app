@@ -133,9 +133,9 @@ export async function widgetTaskHandler(props: WidgetTaskHandlerProps) {
   switch (props.widgetAction) {
     case 'WIDGET_ADDED':
     case 'WIDGET_UPDATE':
+    case 'WIDGET_RESIZED':
       await renderWithFreshData(props.renderWidget);
       break;
-    case 'WIDGET_RESIZED':
     case 'WIDGET_DELETED':
     case 'WIDGET_CLICK':
     default:

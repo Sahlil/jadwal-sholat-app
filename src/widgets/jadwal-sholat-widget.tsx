@@ -33,8 +33,8 @@ function PrayerCell({ label, time }: { label: string; time: string }) {
         justifyContent: 'center',
       }}
     >
-      <TextWidget text={label} style={{ color: '#A7F3D0', fontSize: 11, fontWeight: '600' }} />
-      <TextWidget text={time} style={{ color: '#FFFFFF', fontSize: 14, fontWeight: '700' }} />
+      <TextWidget text={label} style={{ color: '#A7F3D0', fontSize: 10, fontWeight: '600' }} />
+      <TextWidget text={time} style={{ color: '#FFFFFF', fontSize: 13, fontWeight: '700' }} />
     </FlexWidget>
   );
 }
@@ -54,7 +54,8 @@ export function JadwalSholatWidget({ cityName, tanggal, hijri, times }: JadwalSh
         justifyContent: 'center',
         backgroundGradient: { from: '#0F766E', to: '#115E59', orientation: 'TOP_BOTTOM' },
         borderRadius: 18,
-        padding: 14,
+        paddingHorizontal: 10,
+        paddingVertical: 8,
       }}
     >
       <TextWidget
@@ -63,7 +64,7 @@ export function JadwalSholatWidget({ cityName, tanggal, hijri, times }: JadwalSh
         maxLines={1}
         style={{
           color: '#FFFFFF',
-          fontSize: 13,
+          fontSize: 12,
           fontWeight: '700',
           textAlign: 'center',
           width: 'match_parent',
@@ -75,10 +76,10 @@ export function JadwalSholatWidget({ cityName, tanggal, hijri, times }: JadwalSh
         maxLines={1}
         style={{
           color: '#A7F3D0',
-          fontSize: 11,
+          fontSize: 10,
           textAlign: 'center',
           width: 'match_parent',
-          marginTop: 2,
+          marginTop: 1,
         }}
       />
 
@@ -87,7 +88,7 @@ export function JadwalSholatWidget({ cityName, tanggal, hijri, times }: JadwalSh
           width: 'match_parent',
           height: 1,
           backgroundColor: 'rgba(255, 255, 255, 0.25)',
-          marginVertical: 10,
+          marginVertical: 6,
         }}
       />
 
